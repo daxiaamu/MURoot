@@ -1,5 +1,5 @@
 {
   "maxForcedVersionCode": 0,
-  "policyRevision": 8,
-  "reason": "1.1.8: panel always shows the matched ROOT scheme"
+  "policyRevision": 9,
+  "reason": "1.1.9: add two OTA kernel builds, update device-side payload"
 }
