@@ -32,7 +32,7 @@ def get(url,path=None,limit=1024*1024):
                 chunk=response.read(1024*1024)
                 if not chunk:break
                 size+=len(chunk)
-                if size>limit or time.monotonic()-started>90:raise ValueError('Response exceeded limits')
+                if size>limit or time.monotonic()-started>240:raise ValueError('Response exceeded limits')
                 digest.update(chunk);stream.write(chunk)
             if not path:stream.seek(0);chunks=stream.read()
     return (size,digest.hexdigest()) if path else chunks
