@@ -1,5 +1,5 @@
 {
   "maxForcedVersionCode": 0,
-  "policyRevision": 10,
-  "reason": "1.2.0: add OPPO MediaTek 4.19 device packs"
+  "policyRevision": 11,
+  "reason": "1.2.1: run the update check off the shared task slot"
 }
